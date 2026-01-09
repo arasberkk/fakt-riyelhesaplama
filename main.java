@@ -11,7 +11,7 @@ public class faktöriyelhesaplama {
         for(int i = 1; i <= n; i++){
             total = total * i;
         }
-        System.out.println(total);
+        System.out.println("sonuç : "+ total);
     }
 
 
